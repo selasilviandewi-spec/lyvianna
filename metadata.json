@@ -1,0 +1,8 @@
+{
+  "name": "Nur Ramadan - Personal Islamic Planner",
+  "description": "An aesthetic, soft-pink themed Ramadan planner for teenage girls featuring a Gemini-powered voice assistant (Ustadzah) to help with spiritual and personal growth.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
